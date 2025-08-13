@@ -1,0 +1,73 @@
+<svg width="486" height="535" viewBox="0 0 486 535" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="243" cy="257" r="112.5" stroke="#8ED3C3"/>
+<circle cx="243" cy="257" r="125.5" stroke="#8ED3C3" stroke-opacity="0.9"/>
+<circle cx="243" cy="257" r="138.5" stroke="#8ED3C3"/>
+<circle cx="243" cy="257" r="151.5" stroke="#8ED3C3" stroke-opacity="0.85"/>
+<circle cx="243" cy="257" r="164.5" stroke="#8ED3C3" stroke-opacity="0.8"/>
+<circle cx="243" cy="257" r="177.5" stroke="#8ED3C3" stroke-opacity="0.75"/>
+<circle cx="243" cy="257" r="190.5" stroke="#8ED3C3" stroke-opacity="0.7"/>
+<circle cx="243" cy="257" r="203.5" stroke="#8ED3C3" stroke-opacity="0.65"/>
+<g clip-path="url(#clip0_4062_228)">
+<g filter="url(#filter0_f_4062_228)">
+<circle cx="244" cy="258" r="203" stroke="#11F1B2" stroke-width="2"/>
+</g>
+</g>
+<g clip-path="url(#clip1_4062_228)">
+<g filter="url(#filter1_f_4062_228)">
+<circle cx="243" cy="258" r="203" stroke="#11F1B2" stroke-width="2"/>
+</g>
+</g>
+<g filter="url(#filter2_f_4062_228)">
+<circle cx="49" cy="196" r="10" fill="#11F1B2"/>
+</g>
+<g filter="url(#filter3_f_4062_228)">
+<circle cx="49" cy="196" r="5" fill="#11F1B2"/>
+</g>
+<circle cx="243" cy="257" r="216.5" stroke="#8ED3C3" stroke-opacity="0.6"/>
+<circle cx="243" cy="257" r="229.5" stroke="#8ED3C3" stroke-opacity="0.55"/>
+<circle cx="243" cy="252" r="242.5" stroke="#8ED3C3" stroke-opacity="0.5"/>
+<g filter="url(#filter4_f_4062_228)">
+<circle cx="392" cy="118" r="10" fill="#11F1B2"/>
+</g>
+<g filter="url(#filter5_f_4062_228)">
+<circle cx="392" cy="118" r="5" fill="#11F1B2"/>
+</g>
+<defs>
+<filter id="filter0_f_4062_228" x="36" y="50" width="416" height="416" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_4062_228"/>
+</filter>
+<filter id="filter1_f_4062_228" x="35" y="50" width="416" height="416" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_4062_228"/>
+</filter>
+<filter id="filter2_f_4062_228" x="14" y="161" width="70" height="70" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="12.5" result="effect1_foregroundBlur_4062_228"/>
+</filter>
+<filter id="filter3_f_4062_228" x="40" y="187" width="18" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_4062_228"/>
+</filter>
+<filter id="filter4_f_4062_228" x="357" y="83" width="70" height="70" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="12.5" result="effect1_foregroundBlur_4062_228"/>
+</filter>
+<filter id="filter5_f_4062_228" x="383" y="109" width="18" height="18" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_4062_228"/>
+</filter>
+<clipPath id="clip0_4062_228">
+<rect width="212" height="342" fill="white" transform="translate(240 122)"/>
+</clipPath>
+<clipPath id="clip1_4062_228">
+<rect width="282" height="267" fill="white" transform="translate(16 197)"/>
+</clipPath>
+</defs>
+</svg>
